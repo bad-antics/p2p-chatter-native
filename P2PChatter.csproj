@@ -8,11 +8,11 @@
     <UseWPF>true</UseWPF>
     <AssemblyName>P2PChatter</AssemblyName>
     <Version>1.0.0</Version>
-    <Authors>Bad Antics | Built by antx</Authors>
-    <Company>Bad Antics</Company>
+    <Authors>Bad Antics Development | Built by antx</Authors>
+    <Company>Bad Antics Development</Company>
     <Product>P2P Chatter Native</Product>
-    <Description>Native Windows P2P secure messaging application - Built by antx</Description>
-    <Copyright>Copyright © 2025 Bad Antics | Built by antx</Copyright>
+    <Description>Peer-to-peer encrypted messaging application - Built by antx</Description>
+    <Copyright>Copyright © 2025 Bad Antics Development | Built by antx</Copyright>
   </PropertyGroup>
 
 </Project>
